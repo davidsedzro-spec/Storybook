@@ -25,13 +25,13 @@ export default {
 export const Primary = {
   args: {
     primary: true,
-    label: 'Save',
+    label: 'Contact',
   },
 };
 
 export const Secondary = {
   args: {
-    label: 'Submit',
+    label: 'readmore',
   },
 };
 
@@ -56,3 +56,7 @@ export const Small = {
     label: 'Button',
   },
 };
+
+
+
+

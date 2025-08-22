@@ -7,7 +7,7 @@ import './button.css';
 /** Primary UI component for user interaction */
 export const Button = ({
   primary = false,
-  backgroundColor = null,
+  backgroundColor = "#0f0233",
   size = 'medium',
   label,
   ...props
