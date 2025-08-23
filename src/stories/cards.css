@@ -9,13 +9,15 @@
 
 .storybook-card-title {
   font-size: 1.25rem;
-  font-weight: 600;
+  font-weight: 700;
   margin-bottom: 0.75rem;
+  color: #0f0233;
 }
 
 .storybook-card-content {
   font-size: 1rem;
   color: #333;
+  margin: 1rem 0rem;
 }
 
 .storybook-card--small {

@@ -22,8 +22,8 @@
   font-size: 12px;
 }
 .storybook-button--medium {
-  padding: 11px 20px;
-  font-size: 14px;
+  padding: 0.5rem 0.8rem;
+  font-size: 1rem;
 }
 .storybook-button--large {
   padding: 12px 24px;
