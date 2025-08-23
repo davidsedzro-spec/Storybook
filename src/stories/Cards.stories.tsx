@@ -1,4 +1,6 @@
 import Cards from './cards';
+import { Button } from './Button';
+import { Secondary } from './Button.stories';
 
 export default {
   title: 'components/Card Previews',
@@ -18,6 +20,7 @@ export const Medium = {
     title: 'Medium Card',
     content: 'This is a medium card.',
     size: 'medium',
+  button: <Button {...Secondary.args} />,
   },
 };
 
@@ -26,14 +29,8 @@ export const Large = {
     title: 'Large Card',
     content: 'This is a large card.',
     size: 'large',
-  },
-};
-
-export const Larger = {
-  args: {
-    title: 'Larger Card',
-    content: 'This is a larger card.',
-    size: 'larger',
+    button: <Button {...Secondary.args}/>
+   
   },
 };
 
@@ -43,5 +40,6 @@ export const WithBackground = {
     content: 'Custom background color!',
     backgroundColor: '#f0f8ff',
     size: 'medium',
+  button: <Button {...Secondary.args} />,
   },
 };

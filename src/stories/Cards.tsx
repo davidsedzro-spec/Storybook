@@ -2,12 +2,14 @@ import React from 'react';
 import PropTypes from 'prop-types';
 import './cards.css';
 
+
 /** Reusable Card UI component */
 export const Cards = ({
   title,
   content,
   backgroundColor = null,
   size = 'medium',
+  button = null,
   ...props
 }) => {
   return (
@@ -18,6 +20,7 @@ export const Cards = ({
     >
       {title && <h3 className="storybook-card-title">{title}</h3>}
       <div className="storybook-card-content">{content}</div>
+      {button && <div className="storybook-card-button">{button}</div>}
     </div>
   );
 };
@@ -31,6 +34,9 @@ Cards.propTypes = {
   backgroundColor: PropTypes.string,
   /** Card size */
   size: PropTypes.oneOf(['small', 'medium', 'large', 'larger']),
+  /** Optional button (React node) rendered inside the card */
+  button: PropTypes.node,
+
 };
 
 export default Cards;
